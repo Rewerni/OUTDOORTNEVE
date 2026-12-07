@@ -1,0 +1,8 @@
+<!doctype html><html><head><link rel="stylesheet" href="maplibre-gl.css"><script src="maplibre-gl.js"></script>
+<style>html,body,#m{margin:0;width:679px;height:600px}</style></head><body><div id="m"></div><script>
+const q=new URLSearchParams(location.search);
+window.map=new maplibregl.Map({container:'m',style:'https://tiles.openfreemap.org/styles/'+(q.get('style')||'positron'),
+ center:[+q.get('lon'),+q.get('lat')],zoom:+q.get('z'),attributionControl:false,interactive:false,preserveDrawingBuffer:true,pixelRatio:3});
+map.on('idle',()=>{window.READY=1});
+map.on('error',e=>{console.log('ERR',e.error&&e.error.message)});
+</script></body></html>

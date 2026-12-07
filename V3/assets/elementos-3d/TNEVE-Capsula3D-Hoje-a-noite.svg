@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1359" height="660" viewBox="0 0 1359 660"><title>TNEVE — Cápsula 3D "Hoje à noite"</title><defs><linearGradient id="Capsule-Hoje-face-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="280">
+  <stop offset="0" stop-color="#FFE39A"/><stop offset=".5" stop-color="#FFCC55"/><stop offset="1" stop-color="#F5B53A"/></linearGradient>
+<linearGradient id="Capsule-Hoje-side-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1099" y2="0">
+  <stop offset="0" stop-color="#D9981E"/><stop offset=".55" stop-color="#BF7F12"/><stop offset="1" stop-color="#D69A26"/></linearGradient>
+<linearGradient id="Capsule-Hoje-gloss-grad" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="140">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="Capsule-Hoje-rim-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="659" y2="280">
+  <stop offset="0" stop-color="#FFF6D8" stop-opacity=".95"/><stop offset=".5" stop-color="#FFF6D8" stop-opacity=".2"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></linearGradient>
+<linearGradient id="Capsule-Hoje-lowshade-grad" gradientUnits="userSpaceOnUse" x1="0" y1="154" x2="0" y2="280">
+  <stop offset="0" stop-color="#BF7F12" stop-opacity="0"/><stop offset="1" stop-color="#BF7F12" stop-opacity=".35"/></linearGradient></defs><g transform="translate(90 370) rotate(-9) skewX(-10) translate(0 -140)"><g id="Capsule-Hoje-shadow"><rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="140" stroke-linejoin="round" opacity="0.0229" transform="translate(44.8 117.6)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="129" stroke-linejoin="round" opacity="0.0229" transform="translate(42.4 112.0)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="118" stroke-linejoin="round" opacity="0.0229" transform="translate(40.1 106.4)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="108" stroke-linejoin="round" opacity="0.0229" transform="translate(37.7 100.8)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="97" stroke-linejoin="round" opacity="0.0229" transform="translate(35.3 95.2)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="86" stroke-linejoin="round" opacity="0.0229" transform="translate(33.0 89.6)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="75" stroke-linejoin="round" opacity="0.0229" transform="translate(30.6 84.0)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="65" stroke-linejoin="round" opacity="0.0229" transform="translate(28.2 78.4)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="54" stroke-linejoin="round" opacity="0.0229" transform="translate(25.8 72.8)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="43" stroke-linejoin="round" opacity="0.0229" transform="translate(23.5 67.2)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="32" stroke-linejoin="round" opacity="0.0229" transform="translate(21.1 61.6)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="22" stroke-linejoin="round" opacity="0.0229" transform="translate(18.7 56.0)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="11" stroke-linejoin="round" opacity="0.0229" transform="translate(16.4 50.4)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="0" stroke-linejoin="round" opacity="0.0229" transform="translate(14.0 44.8)"/></g>
+<g id="Capsule-Hoje-thickness">
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(9.9 37.8)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(9.4 35.7)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(8.8 33.6)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(8.2 31.5)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(7.7 29.4)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(7.2 27.3)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(6.6 25.2)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(6.1 23.1)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(5.5 21.0)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(5.0 18.9)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(4.4 16.8)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(3.9 14.7)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(3.3 12.6)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(2.8 10.5)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(2.2 8.4)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(1.7 6.3)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(1.1 4.2)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-side-grad)" transform="translate(0.6 2.1)"/>
+<rect x="0" y="0" width="1099.1" height="280" rx="140.0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="3" transform="translate(9.9 37.8)"/>
+</g>
+<rect id="Capsule-Hoje-face" x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-face-grad)"/>
+<rect id="Capsule-Hoje-lower-shade" x="0" y="0" width="1099.1" height="280" rx="140.0" fill="url(#Capsule-Hoje-lowshade-grad)"/>
+<rect id="Capsule-Hoje-gloss" x="44.8" y="19.6" width="1009.5" height="117.6" rx="58.8" fill="url(#Capsule-Hoje-gloss-grad)"/>
+<rect id="Capsule-Hoje-rim-light" x="1.5" y="1.5" width="1096.1" height="277" rx="138.5" fill="none" stroke="url(#Capsule-Hoje-rim-grad)" stroke-width="3.5"/>
+<g id="Capsule-Hoje-content-relief" opacity=".14" transform="translate(0 5.0)"><g fill="none" stroke="#123F52" stroke-width="12.9" stroke-linecap="round" stroke-linejoin="round"><rect x="101.6" y="90.8" width="115.9" height="105.6" rx="25.8"/><line x1="101.6" y1="124.3" x2="217.6" y2="124.3"/><line x1="133.8" y1="79.2" x2="133.8" y2="103.7"/><line x1="185.4" y1="79.2" x2="185.4" y2="103.7"/></g><g fill="#123F52"><circle cx="136.4" cy="152.7" r="8.4"/><circle cx="159.6" cy="152.7" r="8.4"/><circle cx="182.8" cy="152.7" r="8.4"/><circle cx="136.4" cy="175.8" r="8.4"/></g><text x="271.6" y="183.1" font-family="Poppins" font-weight="600" font-size="123.2" letter-spacing="-2" fill="#FFFFFF">Hoje à noite</text></g>
+<g id="Capsule-Hoje-icon"><g fill="none" stroke="#123F52" stroke-width="12.9" stroke-linecap="round" stroke-linejoin="round"><rect x="101.6" y="90.8" width="115.9" height="105.6" rx="25.8"/><line x1="101.6" y1="124.3" x2="217.6" y2="124.3"/><line x1="133.8" y1="79.2" x2="133.8" y2="103.7"/><line x1="185.4" y1="79.2" x2="185.4" y2="103.7"/></g><g fill="#123F52"><circle cx="136.4" cy="152.7" r="8.4"/><circle cx="159.6" cy="152.7" r="8.4"/><circle cx="182.8" cy="152.7" r="8.4"/><circle cx="136.4" cy="175.8" r="8.4"/></g></g>
+<text id="Capsule-Hoje-label" x="271.6" y="183.1" font-family="Poppins" font-weight="600" font-size="123.2" letter-spacing="-2" fill="#1C3E52">Hoje à noite</text></g></svg>

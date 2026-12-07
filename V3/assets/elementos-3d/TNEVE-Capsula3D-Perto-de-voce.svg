@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1467" height="660" viewBox="0 0 1467 660"><title>TNEVE — Cápsula 3D "Perto de você"</title><defs><linearGradient id="Capsule-Perto-face-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="280">
+  <stop offset="0" stop-color="#FF98B8"/><stop offset=".5" stop-color="#F86F9A"/><stop offset="1" stop-color="#F2527F"/></linearGradient>
+<linearGradient id="Capsule-Perto-side-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1207" y2="0">
+  <stop offset="0" stop-color="#C2365F"/><stop offset=".55" stop-color="#A42650"/><stop offset="1" stop-color="#C93B66"/></linearGradient>
+<linearGradient id="Capsule-Perto-gloss-grad" gradientUnits="userSpaceOnUse" x1="0" y1="14" x2="0" y2="140">
+  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="Capsule-Perto-rim-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="724" y2="280">
+  <stop offset="0" stop-color="#FFE3EC" stop-opacity=".95"/><stop offset=".5" stop-color="#FFE3EC" stop-opacity=".2"/><stop offset="1" stop-color="#FFE3EC" stop-opacity="0"/></linearGradient>
+<linearGradient id="Capsule-Perto-lowshade-grad" gradientUnits="userSpaceOnUse" x1="0" y1="154" x2="0" y2="280">
+  <stop offset="0" stop-color="#A42650" stop-opacity="0"/><stop offset="1" stop-color="#A42650" stop-opacity=".35"/></linearGradient></defs><g transform="translate(90 370) rotate(-9) skewX(-10) translate(0 -140)"><g id="Capsule-Perto-shadow"><rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="140" stroke-linejoin="round" opacity="0.0229" transform="translate(44.8 117.6)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="129" stroke-linejoin="round" opacity="0.0229" transform="translate(42.4 112.0)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="118" stroke-linejoin="round" opacity="0.0229" transform="translate(40.1 106.4)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="108" stroke-linejoin="round" opacity="0.0229" transform="translate(37.7 100.8)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="97" stroke-linejoin="round" opacity="0.0229" transform="translate(35.3 95.2)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="86" stroke-linejoin="round" opacity="0.0229" transform="translate(33.0 89.6)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="75" stroke-linejoin="round" opacity="0.0229" transform="translate(30.6 84.0)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="65" stroke-linejoin="round" opacity="0.0229" transform="translate(28.2 78.4)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="54" stroke-linejoin="round" opacity="0.0229" transform="translate(25.8 72.8)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="43" stroke-linejoin="round" opacity="0.0229" transform="translate(23.5 67.2)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="32" stroke-linejoin="round" opacity="0.0229" transform="translate(21.1 61.6)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="22" stroke-linejoin="round" opacity="0.0229" transform="translate(18.7 56.0)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="11" stroke-linejoin="round" opacity="0.0229" transform="translate(16.4 50.4)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="#061A24" stroke="#061A24" stroke-width="0" stroke-linejoin="round" opacity="0.0229" transform="translate(14.0 44.8)"/></g>
+<g id="Capsule-Perto-thickness">
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(9.9 37.8)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(9.4 35.7)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(8.8 33.6)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(8.2 31.5)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(7.7 29.4)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(7.2 27.3)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(6.6 25.2)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(6.1 23.1)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(5.5 21.0)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(5.0 18.9)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(4.4 16.8)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(3.9 14.7)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(3.3 12.6)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(2.8 10.5)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(2.2 8.4)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(1.7 6.3)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(1.1 4.2)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-side-grad)" transform="translate(0.6 2.1)"/>
+<rect x="0" y="0" width="1207.5" height="280" rx="140.0" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="3" transform="translate(9.9 37.8)"/>
+</g>
+<rect id="Capsule-Perto-face" x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-face-grad)"/>
+<rect id="Capsule-Perto-lower-shade" x="0" y="0" width="1207.5" height="280" rx="140.0" fill="url(#Capsule-Perto-lowshade-grad)"/>
+<rect id="Capsule-Perto-gloss" x="44.8" y="19.6" width="1117.9" height="117.6" rx="58.8" fill="url(#Capsule-Perto-gloss-grad)"/>
+<rect id="Capsule-Perto-rim-light" x="1.5" y="1.5" width="1204.5" height="277" rx="138.5" fill="none" stroke="url(#Capsule-Perto-rim-grad)" stroke-width="3.5"/>
+<g id="Capsule-Perto-content-relief" opacity=".14" transform="translate(0 5.0)"><g><path d="M 159.60,201.60 C 150.33,188.62 113.23,163.58 113.23,127.41 A 46.37 46.37 0 1 1 205.97,127.41 C 205.97,163.58 168.87,188.62 159.60,201.60 Z" fill="#000000"/><circle cx="159.6" cy="127.4" r="19.5" fill="#F2527F"/></g><text x="271.6" y="183.1" font-family="Poppins" font-weight="600" font-size="123.2" letter-spacing="-2" fill="#000000">Perto de você</text></g>
+<g id="Capsule-Perto-icon"><g><path d="M 159.60,201.60 C 150.33,188.62 113.23,163.58 113.23,127.41 A 46.37 46.37 0 1 1 205.97,127.41 C 205.97,163.58 168.87,188.62 159.60,201.60 Z" fill="#FFFFFF"/><circle cx="159.6" cy="127.4" r="19.5" fill="#F2527F"/></g></g>
+<text id="Capsule-Perto-label" x="271.6" y="183.1" font-family="Poppins" font-weight="600" font-size="123.2" letter-spacing="-2" fill="#FFFFFF">Perto de você</text></g></svg>
