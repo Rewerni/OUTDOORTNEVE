@@ -97,6 +97,47 @@ def map_ground(pid, key, r, pal):
     o.append('</g>')
     return '\n'.join(o)
 
+# ───────────────────────── Card 3D de experiência (foto + ícone + rótulo) ─────────────────────────
+CW_, CH_, CR_ = 740, 700, 78
+def chip_icon(kind):
+    if kind == 'eventos':
+        return '#F45B88', '#D93E6E', calendar_icon(28, 26, 68, '#FFFFFF')
+    return '#FFC857', '#E6A833', pin_icon(26, 22, 72, PETROL, '#FFC857')
+def card3d(cid, img, label, chip, w=CW_, h=CH_, R=CR_):
+    m = 24; ph = 446; pr = R - m
+    c1, c2, ic = chip_icon(chip)
+    defs = (f'<clipPath id="{cid}-photo-clip"><rect x="{m}" y="{m}" width="{w-2*m}" height="{ph}" rx="{pr}"/></clipPath>'
+            f'<linearGradient id="{cid}-face-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="{h}">'
+            '<stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2F6F8"/></linearGradient>'
+            f'<linearGradient id="{cid}-side-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="{w}" y2="0">'
+            '<stop offset="0" stop-color="#B7C5CF"/><stop offset=".5" stop-color="#C9D5DD"/><stop offset="1" stop-color="#AFBEC9"/></linearGradient>'
+            f'<linearGradient id="{cid}-photo-shade" gradientUnits="userSpaceOnUse" x1="0" y1="{m+ph*0.55:.0f}" x2="0" y2="{m+ph}">'
+            '<stop offset="0" stop-color="#0B3040" stop-opacity="0"/><stop offset="1" stop-color="#0B3040" stop-opacity=".22"/></linearGradient>'
+            f'<linearGradient id="{cid}-chip-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="124">'
+            f'<stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>')
+    rect = f'<rect x="0" y="0" width="{w}" height="{h}" rx="{R}"/>'
+    b = [f'<g id="{cid}-shadow">' + smooth_shadow(rect, '#03141B', 14, 170, 0, .5, (26, 96), (8, 30)) + '</g>']
+    b.append(f'<g id="{cid}-thickness">')
+    for k in range(14, 0, -1):
+        b.append(f'<rect x="0" y="0" width="{w}" height="{h}" rx="{R}" fill="url(#{cid}-side-grad)" transform="translate({k*0.4:.1f} {k*1.8:.1f})"/>')
+    b.append('</g>')
+    b.append(f'<rect id="{cid}-face" x="0" y="0" width="{w}" height="{h}" rx="{R}" fill="url(#{cid}-face-grad)"/>')
+    b.append(f'<rect x="2" y="2" width="{w-4}" height="{h-4}" rx="{R-2}" fill="none" stroke="#FFFFFF" stroke-width="4"/>')
+    b.append(f'<g id="{cid}-photo" clip-path="url(#{cid}-photo-clip)"><image x="{m}" y="{m}" width="{w-2*m}" height="{ph}" preserveAspectRatio="xMidYMid slice" '
+             f'xlink:href="{b64(os.path.join(HERE, img), "image/jpeg")}"/><rect x="{m}" y="{m}" width="{w-2*m}" height="{ph}" fill="url(#{cid}-photo-shade)"/></g>')
+    b.append(f'<rect x="{m}" y="{m}" width="{w-2*m}" height="{ph}" rx="{pr}" fill="none" stroke="#0B3040" stroke-opacity=".08" stroke-width="3"/>')
+    cy = m + ph + (h - m - ph) / 2
+    b.append(f'<g id="{cid}-icon" transform="translate(46 {cy-62:.0f})"><rect width="124" height="124" rx="38" fill="url(#{cid}-chip-grad)"/>'
+             f'<rect x="6" y="5" width="112" height="50" rx="25" fill="#FFFFFF" fill-opacity=".22"/>{ic}</g>')
+    b.append(f'<text id="{cid}-label" x="204" y="{cy+36:.0f}" font-family="Poppins" font-weight="600" font-size="104" letter-spacing="-2" fill="{PETROL}">{label}</text>')
+    return defs, '\n'.join(b)
+CARDS = [('Card3D-Eventos', 'card_musica.jpg', 'Eventos', 'eventos', 5960, 330, -5),
+         ('Card3D-Lugares', 'card_gastro.jpg', 'Lugares', 'lugares', 7860, 760, 4)]
+def standalone_card(cid, img, label, chip):
+    d, b = card3d(cid, img, label, chip)
+    return (f'<svg xmlns="{SVGNS}" xmlns:xlink="{XL}" width="1100" height="1100" viewBox="0 0 1100 1100"><title>TNEVE — Card 3D "{label}"</title>'
+            f'<defs>{d}</defs><g transform="translate(170 150) rotate(-4)">{b}</g></svg>')
+
 def build():
     D = []; P = []; a = P.append
     # Fundo (cores do Figma)
@@ -208,22 +249,10 @@ def build():
     a('</g>')
 
     # cartões fotográficos (secundários, sem texto)
-    a('<g id="17-Fotografias-opcionais">')
-    for cid, img, x, y, w, h, rot, badge in [('Card-musica-eventos', 'card_musica.jpg', 6330, 300, 660, 470, -5, 'music'),
-                                             ('Card-gastronomia-lugares', 'card_gastro.jpg', 7980, 700, 660, 470, 5, 'food')]:
-        D.append(f'<clipPath id="{cid}-clip"><rect x="0" y="0" width="{w}" height="{h}" rx="40"/></clipPath>')
-        a(f'<g id="{cid}" transform="translate({x} {y}) rotate({rot})">')
-        a(smooth_shadow(f'<rect x="-6" y="-6" width="{w+12}" height="{h+12}" rx="52"/>', '#03141B', 14, 120, 0, .45, (10, 60), (4, 18)))
-        a(f'<rect x="-16" y="-16" width="{w+32}" height="{h+32}" rx="56" fill="#FFFFFF"/>')
-        a(f'<g clip-path="url(#{cid}-clip)"><image width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice" xlink:href="{b64(os.path.join(HERE, img), "image/jpeg")}"/></g>')
-        a('</g>')
-    a('</g>')
-    # cápsulas
-    a('<g id="18-Capsulas-3D">')
-    cd, cb, cw, ch = capsule3d('Capsula-Eventos', 'Eventos', 'pink', lambda x, y, s: calendar_icon(x, y, s, '#FFFFFF'), Hc=250)
-    D.append(cd); a(f'<g id="Capsula-Eventos-rosa" transform="translate(5830 660) rotate(-6) skewX(-8)">{cb}</g>')
-    cd, cb, cw, ch = capsule3d('Capsula-Lugares', 'Lugares', 'yellow', lambda x, y, s: pin_icon(x, y, s, PETROL, YELLOW), Hc=250)
-    D.append(cd); a(f'<g id="Capsula-Lugares-amarela" transform="translate(7700 1170) rotate(-6) skewX(-8)">{cb}</g>')
+    a('<g id="17-Cards-de-experiencias">')
+    for cid, img, label, chip, x, y, rot in CARDS:
+        cd, cb = card3d(cid, img, label, chip)
+        D.append(cd); a(f'<g id="{cid}" transform="translate({x} {y}) rotate({rot})">{cb}</g>')
     a('</g>')
 
     # gastronomia (Figma), site/IG, pin rosa (Figma), canto amarelo

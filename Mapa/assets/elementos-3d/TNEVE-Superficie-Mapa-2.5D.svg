@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="5100" height="3200" viewBox="4050 -40 5100 3200"><title>TNEVE — Superfície cartográfica 2.5D (Maceió)</title><desc>Mapa © OpenFreeMap © OpenMapTiles © OpenStreetMap contributors</desc><defs><clipPath id="slab-clip"><path d="M 4300,520 C 4650,265 5300,175 6150,150 C 7150,124 8150,104 9120,92 L 9120,2600 C 8720,2705 8180,2775 7560,2790 C 6880,2806 6260,2830 5760,2985 L 5560,3120 L 4200,3120 Z" /></clipPath>
-<linearGradient id="rim-grad" gradientUnits="userSpaceOnUse" x1="5600" y1="0" x2="9000" y2="0">
-  <stop offset="0" stop-color="#1A8FA6" /><stop offset=".5" stop-color="#23A9C0" /><stop offset="1" stop-color="#1B8EA4" /></linearGradient>
-<linearGradient id="map-left-grad" gradientUnits="userSpaceOnUse" x1="4300" y1="0" x2="5900" y2="0">
-  <stop offset="0" stop-color="#0B3040" stop-opacity=".5" /><stop offset="1" stop-color="#0B3040" stop-opacity="0" /></linearGradient>
-<radialGradient id="map-light-grad" gradientUnits="userSpaceOnUse" cx="7300" cy="1900" r="2600">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="5100" height="3200" viewBox="4050 -40 5100 3200"><title>TNEVE — Superfície cartográfica 2.5D (Maceió)</title><desc>Mapa © OpenFreeMap © OpenMapTiles © OpenStreetMap contributors</desc><defs><radialGradient id="map-light-grad" gradientUnits="userSpaceOnUse" cx="7300" cy="1900" r="2600">
   <stop offset="0" stop-color="#FFFFFF" stop-opacity=".22" /><stop offset="1" stop-color="#FFFFFF" stop-opacity="0" /></radialGradient>
 <linearGradient id="map-sea-grad" gradientUnits="userSpaceOnUse" x1="7000" y1="1200" x2="9000" y2="2700">
   <stop offset="0" stop-color="#28BCD3" stop-opacity="0" /><stop offset="1" stop-color="#28BCD3" stop-opacity=".22" /></linearGradient>
-<linearGradient id="map-far-grad" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="1150">
-  <stop offset="0" stop-color="#0E3A4C" stop-opacity=".5" /><stop offset=".45" stop-color="#2A6F86" stop-opacity=".16" /><stop offset="1" stop-color="#2A6F86" stop-opacity="0" /></linearGradient>
 <linearGradient id="rim-shade-grad" gradientUnits="userSpaceOnUse" x1="0" y1="2600" x2="0" y2="3060">
   <stop offset="0" stop-color="#FFFFFF" stop-opacity=".0" /><stop offset="1" stop-color="#06202B" stop-opacity=".35" /></linearGradient>
+<linearGradient id="map-far-grad" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="1150">
+  <stop offset="0" stop-color="#0E3A4C" stop-opacity=".5" /><stop offset=".45" stop-color="#2A6F86" stop-opacity=".16" /><stop offset="1" stop-color="#2A6F86" stop-opacity="0" /></linearGradient>
+<linearGradient id="map-left-grad" gradientUnits="userSpaceOnUse" x1="4300" y1="0" x2="5900" y2="0">
+  <stop offset="0" stop-color="#0B3040" stop-opacity=".5" /><stop offset="1" stop-color="#0B3040" stop-opacity="0" /></linearGradient>
+<linearGradient id="rim-grad" gradientUnits="userSpaceOnUse" x1="5600" y1="0" x2="9000" y2="0">
+  <stop offset="0" stop-color="#1A8FA6" /><stop offset=".5" stop-color="#23A9C0" /><stop offset="1" stop-color="#1B8EA4" /></linearGradient>
+<clipPath id="slab-clip"><path d="M 4300,520 C 4650,265 5300,175 6150,150 C 7150,124 8150,104 9120,92 L 9120,2600 C 8720,2705 8180,2775 7560,2790 C 6880,2806 6260,2830 5760,2985 L 5560,3120 L 4200,3120 Z" /></clipPath>
 </defs><g id="03-Mapa-expandido">
 <g id="03a-Sombra-da-superficie" transform="translate(-40 104)"><path d="M 4300,520 C 4650,265 5300,175 6150,150 C 7150,124 8150,104 9120,92 L 9120,2600 C 8720,2705 8180,2775 7560,2790 C 6880,2806 6260,2830 5760,2985 L 5560,3120 L 4200,3120 Z" fill="#020C11" stroke="#020C11" stroke-width="260" stroke-linejoin="round" opacity="0.0344" transform="translate(0.0 40.0)"/>
 <path d="M 4300,520 C 4650,265 5300,175 6150,150 C 7150,124 8150,104 9120,92 L 9120,2600 C 8720,2705 8180,2775 7560,2790 C 6880,2806 6260,2830 5760,2985 L 5560,3120 L 4200,3120 Z" fill="#020C11" stroke="#020C11" stroke-width="243" stroke-linejoin="round" opacity="0.0344" transform="translate(0.0 38.0)"/>

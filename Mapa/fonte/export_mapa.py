@@ -25,8 +25,8 @@ files = {
  'assets/elementos-3d/TNEVE-Pin3D-Petroleo.svg': V2.standalone_pin('petrol', 215),
  'assets/elementos-3d/TNEVE-Pin3D-Amarelo.svg': V2.standalone_pin('yellow', 215),
  'assets/elementos-3d/TNEVE-Pin3D-Ciano.svg': V2.standalone_pin('cyan', 215),
- 'assets/elementos-3d/TNEVE-Capsula3D-Eventos.svg': V2.standalone_capsule('Capsula-Eventos', 'Eventos', 'pink', lambda x, y, s: B.calendar_icon(x, y, s, '#FFFFFF')),
- 'assets/elementos-3d/TNEVE-Capsula3D-Lugares.svg': V2.standalone_capsule('Capsula-Lugares', 'Lugares', 'yellow', lambda x, y, s: B.pin_icon(x, y, s, B.PETROL, B.YELLOW)),
+ 'assets/elementos-3d/TNEVE-Card3D-Eventos.svg': B.standalone_card('Card3D-Eventos', 'card_musica.jpg', 'Eventos', 'eventos'),
+ 'assets/elementos-3d/TNEVE-Card3D-Lugares.svg': B.standalone_card('Card3D-Lugares', 'card_gastro.jpg', 'Lugares', 'lugares'),
 }
 for k, v in files.items(): open(D + k, 'w', encoding='utf-8').write(v)
 for f in [main] + [D + k for k in files]:
