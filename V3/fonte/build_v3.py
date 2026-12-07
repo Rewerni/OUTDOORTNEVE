@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build import text_w, POP, smooth_shadow, load_icon, UP, GASTRO_BODY, CYAN, PINK, YELLOW, WHITE, GOLD
 import build_v2 as V2
 from build_v2 import (img64, pin_d, pin3d, pin_ground, capsule3d, calendar_icon, pin_icon, phone_defs, phone_group,
-                      UI, WM_D, GP_URI, GP_RATIO, PW, PH, SW_, SH_, VW, VH, K, PIN_PALETTES, CAP_PALETTES)
+                      UI, WM_D, GP_URI, screen_ui, map_to_local, PIN3D_A, GP_RATIO, PW, PH, SW_, SH_, VW, VH, K, PIN_PALETTES, CAP_PALETTES)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCR = os.path.dirname(HERE)
@@ -150,7 +150,7 @@ def build():
 <linearGradient id="cta-pill-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="124">
   <stop offset="0" stop-color="#FFD978"/><stop offset="1" stop-color="#F8BE45"/></linearGradient>''')
     D.append(phone_defs())
-    sd, sb = screen_v3('ui3'); D.append(sd)
+    sd, sb = screen_ui('ui3'); D.append(sd)
 
     # 01 fundo
     a('<g id="01-Background">')
@@ -173,7 +173,7 @@ def build():
 
     # pin 3D: efeitos de chão dentro da tela
     pr = 168
-    lx, ly = map3_to_local(*PIN3D)
+    lx, ly = map_to_local(*PIN3D_A)
     ground = f'<g id="Pin3D-ground" transform="translate({lx:.1f} {ly:.1f})">{pin_ground("Pin3D-pink", pr, "pink")}</g>'
     # 05–08 celular
     ph = phone_group(f'translate({PX} {PY}) rotate({PROT})', sb, ground)
@@ -251,15 +251,15 @@ def build():
     return head + '<defs>\n' + '\n'.join(D) + '\n</defs>\n' + '\n'.join(P) + '\n</svg>', hl_w
 
 def standalone_screen():
-    d, b = screen_v3('ui3')
+    d, b = screen_ui('ui3')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{VW}" height="{VH}" viewBox="0 0 {VW} {VH}">'
-            '<title>TNEVE — Interface demonstrativa V3 (ilustrativa)</title>'
+            '<title>TNEVE — Interface demonstrativa (layout real do app, conteúdo ilustrativo)</title>'
             '<desc>Conteúdo fictício. Mapa real de Maceió © OpenFreeMap © OpenMapTiles © OpenStreetMap contributors. Pins coloridos: recurso gráfico demonstrativo.</desc>'
             f'<defs>{d}</defs>{b}</svg>')
 
 def standalone_mockup():
-    d, b = screen_v3('ui3')
-    pr = 168; lx, ly = map3_to_local(*PIN3D)
+    d, b = screen_ui('ui3')
+    pr = 168; lx, ly = map_to_local(*PIN3D_A)
     ground = f'<g transform="translate({lx:.1f} {ly:.1f})">{pin_ground("Pin3D-pink", pr, "pink")}</g>'
     dd, body = pin3d('Pin3D-pink', pr, 'pink')
     ph = phone_group('translate(950 1550)', b, ground).replace('#5B1131', '#04141C').replace('#2E0818', '#020A0E')

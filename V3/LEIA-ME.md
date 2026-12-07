@@ -8,7 +8,7 @@ Prancheta: 9000 × 3000 un. (1 un. = 1 mm). V1 (raiz) e V2 (`/V2`) preservadas.
 3. **Gráfica**: confirmar sangria, perfil de cor e resolução mínima. A fotografia tem 2000 px para ~4,9 m (~10 dpi).
 
 ## Conteúdo
-- **Tela**: interface demonstrativa em tema petróleo, com conteúdo fictício: marca, "Maceió, AL", categorias Eventos / Lugares / Ofertas, mapa real (OpenFreeMap, com atribuição), pins coloridos demonstrativos e o card "Festival na Orla". A peça traz a nota "Interface ilustrativa."
+- **Tela**: mesmo layout do print real do app TNEVE (cabeçalho com tneve, busca, Antes/Agora/Depois, Hoje/Amanhã/Final de semana, mapa OpenFreeMap de Maceió, "Eventos visíveis no mapa", card de evento e barra de abas). Foram trocados só "Olá, Remany" (removido) e o evento real, substituído por "Música ao vivo na orla" (fictício). Os pins coloridos são demonstrativos. A peça traz a nota "Interface ilustrativa."
 - **3D**: cápsulas "Perto de você" (rosa) e "Hoje à noite" (amarelo), pin 3D rosa saindo do mapa e o ícone de gastronomia original. Todos em SVG sem filtros, com perspectiva afim (rotação + inclinação).
 - **Foto**: a mesma fotografia Krea, com harmonização leve em camadas separadas (`Photo-color-harmony`, removível).
 - **Badge Google Play**: oficial, pt-BR.
