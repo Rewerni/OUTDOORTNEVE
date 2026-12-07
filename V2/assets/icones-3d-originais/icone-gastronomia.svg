@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Ícone de gastronomia — dourado acetinado</title>
+  <desc>Reconstrução vetorial do ícone tridimensional de gastronomia, com face dourada e talheres brancos em relevo. Fundo transparente.</desc>
+  <defs>
+    <linearGradient id="gold-volume" gradientUnits="userSpaceOnUse" x1="225" y1="625" x2="665" y2="205">
+      <stop stop-color="#935015"/><stop offset=".28" stop-color="#9E5D12"/><stop offset=".49" stop-color="#CB8625"/><stop offset=".68" stop-color="#D0954A"/><stop offset=".86" stop-color="#BE7B31"/><stop offset="1" stop-color="#E2AD67"/>
+    </linearGradient>
+    <linearGradient id="rim-gold" gradientUnits="userSpaceOnUse" x1="187" y1="150" x2="498" y2="535">
+      <stop stop-color="#FFE0A0"/><stop offset=".20" stop-color="#FFD789"/><stop offset=".45" stop-color="#FFC663"/><stop offset=".70" stop-color="#E6A133"/><stop offset=".87" stop-color="#F7BD50"/><stop offset="1" stop-color="#DF9221"/>
+    </linearGradient>
+    <linearGradient id="face-gold" gradientUnits="userSpaceOnUse" x1="139" y1="156" x2="558" y2="422">
+      <stop stop-color="#FFD078"/><stop offset=".26" stop-color="#FCC763"/><stop offset=".58" stop-color="#FFC653"/><stop offset=".83" stop-color="#FBC04B"/><stop offset="1" stop-color="#F5B640"/>
+    </linearGradient>
+    <radialGradient id="face-diffuse" gradientUnits="userSpaceOnUse" cx="235" cy="220" r="490" gradientTransform="translate(0 18) scale(1 .94)">
+      <stop stop-color="#FFE1A1" stop-opacity=".22"/><stop offset=".47" stop-color="#FFD382" stop-opacity=".09"/><stop offset="1" stop-color="#FFD382" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="upper-highlight" gradientUnits="userSpaceOnUse" x1="75" y1="265" x2="594" y2="104">
+      <stop stop-color="#FFF0CB" stop-opacity=".04"/><stop offset=".26" stop-color="#FFF1CC" stop-opacity=".62"/><stop offset=".63" stop-color="#FFE8AE" stop-opacity=".49"/><stop offset="1" stop-color="#FFF1C7" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="right-rim-light" gradientUnits="userSpaceOnUse" x1="591" y1="146" x2="462" y2="571">
+      <stop stop-color="#FFE8A5" stop-opacity="0"/><stop offset=".30" stop-color="#F9C36D" stop-opacity=".12"/><stop offset=".76" stop-color="#FFDB8B" stop-opacity=".65"/><stop offset="1" stop-color="#FFE2A4" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="lower-left-glint" gradientUnits="userSpaceOnUse" x1="56" y1="423" x2="146" y2="590">
+      <stop stop-color="#FFF0B8" stop-opacity="0"/><stop offset=".43" stop-color="#FFE5A4" stop-opacity=".7"/><stop offset=".70" stop-color="#FFF2C7" stop-opacity=".85"/><stop offset="1" stop-color="#FFE5A4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ceramic-white" gradientUnits="userSpaceOnUse" x1="250" y1="220" x2="374" y2="486">
+      <stop stop-color="#FFFEF8"/><stop offset=".37" stop-color="#FFFFFF"/><stop offset=".77" stop-color="#FAFAF6"/><stop offset="1" stop-color="#F4F4EE"/>
+    </linearGradient>
+    <linearGradient id="symbol-side" gradientUnits="userSpaceOnUse" x1="229" y1="231" x2="350" y2="489">
+      <stop stop-color="#FFF4DC"/><stop offset=".39" stop-color="#EDE5CE"/><stop offset=".79" stop-color="#DBD6C2"/><stop offset="1" stop-color="#C6BBA3"/>
+    </linearGradient>
+  <linearGradient id="volume-ambient" gradientUnits="userSpaceOnUse" x1="245" y1="652" x2="600" y2="315"><stop offset="0" stop-color="#8A480D" stop-opacity="0.32"/><stop offset="0.24" stop-color="#925013" stop-opacity="0.15"/><stop offset="0.5" stop-color="#AB6818" stop-opacity="0"/><stop offset="1" stop-color="#AB6818" stop-opacity="0"/></linearGradient><linearGradient id="volume-golden-bounce" gradientUnits="userSpaceOnUse" x1="420" y1="650" x2="660" y2="495"><stop offset="0" stop-color="#FFC75D" stop-opacity="0"/><stop offset="0.35" stop-color="#FFC75D" stop-opacity="0.1"/><stop offset="0.7" stop-color="#F5B74A" stop-opacity="0.22"/><stop offset="1" stop-color="#EAB05B" stop-opacity="0.04"/></linearGradient></defs>
+  <g id="Gastronomia" transform="translate(512 512) scale(1.36) translate(-349 -368)">
+    <g id="01-Corpo-lateral">
+      <path id="Volume-principal" fill="url(#gold-volume)" d="M 49,480 C 62,422 99,299 130,211 C 155,145 200,109 261,98 C 323,87 409,78 487,75 C 540,72 572,84 595,112 C 620,138 647,179 653,209 C 660,240 651,266 640,301 L 564,557 C 549,610 516,642 466,654 C 448,659 430,661 403,660 L 164,648 C 112,646 75,629 55,594 C 39,568 33,529 49,480 Z"/>
+      <path id="Sombra-ambiente-volume" fill="url(#volume-ambient)" d="M 49,480 C 62,422 99,299 130,211 C 155,145 200,109 261,98 C 323,87 409,78 487,75 C 540,72 572,84 595,112 C 620,138 647,179 653,209 C 660,240 651,266 640,301 L 564,557 C 549,610 516,642 466,654 C 448,659 430,661 403,660 L 164,648 C 112,646 75,629 55,594 C 39,568 33,529 49,480 Z"/><path id="Reflexo-dourado-volume" fill="url(#volume-golden-bounce)" d="M 49,480 C 62,422 99,299 130,211 C 155,145 200,109 261,98 C 323,87 409,78 487,75 C 540,72 572,84 595,112 C 620,138 647,179 653,209 C 660,240 651,266 640,301 L 564,557 C 549,610 516,642 466,654 C 448,659 430,661 403,660 L 164,648 C 112,646 75,629 55,594 C 39,568 33,529 49,480 Z"/></g>
+    <g id="02-Face-e-chanfro">
+      <path id="Chanfro-externo" fill="url(#rim-gold)" d="M 261,98 C 323,87 410,78 487,75 C 535,73 565,81 585,103 C 608,129 611,161 599,204 L 511,489 C 489,557 439,595 371,603 C 346,606 322,605 298,604 L 123,598 C 88,596 65,582 51,558 C 37,535 40,511 49,480 L 130,211 C 150,145 198,109 261,98 Z"/>
+      <path id="Chanfro-transicao-1" fill="url(#face-gold)" opacity="0.23" d="M 261.72,99.68 C 323.48,88.68 410.48,79.68 487.48,76.68 C 534.52,74.68 563.56,82.68 583.32,104.44 C 605.84,129.96 608.6,161.0 596.84,203.04 L 508.84,488.04 C 487.08,555.56 438.04,592.84 370.52,600.84 C 346.24,603.6 322.0,602.84 298.0,601.84 L 123.24,595.84 C 88.96,593.84 66.2,580.32 52.68,556.56 C 39.16,534.04 42.16,510.28 50.92,480.24 L 131.92,211.48 C 151.68,146.44 198.96,110.68 261.72,99.68 Z"/><path id="Chanfro-transicao-2" fill="url(#face-gold)" opacity="0.42" d="M 262.5,101.5 C 324.0,90.5 411.0,81.5 488.0,78.5 C 534.0,76.5 562.0,84.5 581.5,106.0 C 603.5,131.0 606.0,161.0 594.5,202.0 L 506.5,487.0 C 485.0,554.0 437.0,590.5 370.0,598.5 C 346.5,601.0 322.0,600.5 298.0,599.5 L 123.5,593.5 C 90.0,591.5 67.5,578.5 54.5,555.0 C 41.5,533.0 44.5,509.5 53.0,480.5 L 134.0,212.0 C 153.5,148.0 200.0,112.5 262.5,101.5 Z"/><path id="Chanfro-transicao-3" fill="url(#face-gold)" opacity="0.69" d="M 263.28,103.32 C 324.52,92.32 411.52,83.32 488.52,80.32 C 533.48,78.32 560.44,86.32 579.68,107.56 C 601.16,132.04 603.4,161.0 592.16,200.96 L 504.16,485.96 C 482.92,552.44 435.96,588.16 369.48,596.16 C 346.76,598.4 322.0,598.16 298.0,597.16 L 123.76,591.16 C 91.04,589.16 68.8,576.68 56.32,553.44 C 43.84,531.96 46.84,508.72 55.08,480.76 L 136.08,212.52 C 155.32,149.56 201.04,114.32 263.28,103.32 Z"/><path id="Face-frontal" fill="url(#face-gold)" d="M 264,105 C 325,94 412,85 489,82 C 533,80 559,88 578,109 C 599,133 601,161 590,200 L 502,485 C 481,551 435,586 369,594 C 347,596 322,596 298,595 L 124,589 C 92,587 70,575 58,552 C 46,531 49,508 57,481 L 138,213 C 157,151 202,116 264,105 Z"/>
+      <path id="Iluminacao-difusa" fill="url(#face-diffuse)" d="M 264,105 C 325,94 412,85 489,82 C 533,80 559,88 578,109 C 599,133 601,161 590,200 L 502,485 C 481,551 435,586 369,594 C 347,596 322,596 298,595 L 124,589 C 92,587 70,575 58,552 C 46,531 49,508 57,481 L 138,213 C 157,151 202,116 264,105 Z"/>
+    </g>
+    <g id="03-Reflexos-das-bordas" fill="none" stroke-linecap="round">
+      <path id="Reflexo-superior-suave" stroke="url(#upper-highlight)" stroke-width="5" d="M 121,252 C 136,191 166,143 209,119 C 229,108 248,103 269,99 C 333,88 418,80 488,78 C 530,76 559,83 580,104"/>
+      <path id="Reflexo-superior-fino" stroke="url(#upper-highlight)" stroke-width="1.8" d="M 145,194 C 166,145 209,111 262,102 C 329,90 411,82 488,79 C 530,77 557,84 575,100" opacity=".55"/>
+      <path id="Reflexo-lateral-suave" stroke="url(#right-rim-light)" stroke-width="6" d="M 601,161 C 600,179 596,193 590,213 L 503,489 C 487,540 456,574 410,590"/>
+      <path id="Reflexo-lateral-fino" stroke="url(#right-rim-light)" stroke-width="2" d="M 597,174 C 595,191 588,210 583,228 L 502,488 C 486,537 458,568 421,584" opacity=".55"/>
+      <path id="Reflexo-inferior-esquerdo" stroke="url(#lower-left-glint)" stroke-width="5.5" d="M 61,440 C 50,477 43,508 47,531 C 52,562 77,583 111,590"/>
+      <path id="Reflexo-inferior-fino" stroke="url(#lower-left-glint)" stroke-width="2" d="M 56,468 C 46,499 45,520 53,543 C 63,570 83,583 108,586" opacity=".55"/>
+    </g>
+    <g id="04-Garfo">
+      <g id="Garfo-sombra-de-contato" fill="#A9621B" stroke="#A9621B" stroke-linejoin="round">
+        <path opacity=".045" stroke-width="15" transform="translate(6 8)" d="M 260,226 C 262,220 268,217 274,219 C 280,221 281,225 279,231 L 261,281 C 259,286 261,288 267,288 C 272,288 275,286 277,280 L 295,225 C 297,220 301,218 307,220 C 312,221 314,225 312,231 L 294,283 C 292,288 295,290 300,290 C 305,290 308,287 310,281 L 328,226 C 330,221 335,219 340,221 C 346,223 347,227 345,234 L 324,304 C 318,321 307,329 288,334 C 283,336 279,340 277,348 L 244,464 C 241,475 231,480 219,478 C 207,477 201,470 205,458 L 246,340 C 248,334 245,331 240,327 C 231,321 231,309 235,298 Z"/>
+        <path opacity=".075" stroke-width="8" transform="translate(5 7)" d="M 260,226 C 262,220 268,217 274,219 C 280,221 281,225 279,231 L 261,281 C 259,286 261,288 267,288 C 272,288 275,286 277,280 L 295,225 C 297,220 301,218 307,220 C 312,221 314,225 312,231 L 294,283 C 292,288 295,290 300,290 C 305,290 308,287 310,281 L 328,226 C 330,221 335,219 340,221 C 346,223 347,227 345,234 L 324,304 C 318,321 307,329 288,334 C 283,336 279,340 277,348 L 244,464 C 241,475 231,480 219,478 C 207,477 201,470 205,458 L 246,340 C 248,334 245,331 240,327 C 231,321 231,309 235,298 Z"/>
+        <path opacity=".20" stroke-width="3" transform="translate(5 6)" d="M 260,226 C 262,220 268,217 274,219 C 280,221 281,225 279,231 L 261,281 C 259,286 261,288 267,288 C 272,288 275,286 277,280 L 295,225 C 297,220 301,218 307,220 C 312,221 314,225 312,231 L 294,283 C 292,288 295,290 300,290 C 305,290 308,287 310,281 L 328,226 C 330,221 335,219 340,221 C 346,223 347,227 345,234 L 324,304 C 318,321 307,329 288,334 C 283,336 279,340 277,348 L 244,464 C 241,475 231,480 219,478 C 207,477 201,470 205,458 L 246,340 C 248,334 245,331 240,327 C 231,321 231,309 235,298 Z"/>
+      </g>
+      <path id="Garfo-extrusao" fill="url(#symbol-side)" transform="translate(3 4)" d="M 260,226 C 262,220 268,217 274,219 C 280,221 281,225 279,231 L 261,281 C 259,286 261,288 267,288 C 272,288 275,286 277,280 L 295,225 C 297,220 301,218 307,220 C 312,221 314,225 312,231 L 294,283 C 292,288 295,290 300,290 C 305,290 308,287 310,281 L 328,226 C 330,221 335,219 340,221 C 346,223 347,227 345,234 L 324,304 C 318,321 307,329 288,334 C 283,336 279,340 277,348 L 244,464 C 241,475 231,480 219,478 C 207,477 201,470 205,458 L 246,340 C 248,334 245,331 240,327 C 231,321 231,309 235,298 Z"/>
+      <path id="Garfo-face-branca" fill="url(#ceramic-white)" d="M 260,226 C 262,220 268,217 274,219 C 280,221 281,225 279,231 L 261,281 C 259,286 261,288 267,288 C 272,288 275,286 277,280 L 295,225 C 297,220 301,218 307,220 C 312,221 314,225 312,231 L 294,283 C 292,288 295,290 300,290 C 305,290 308,287 310,281 L 328,226 C 330,221 335,219 340,221 C 346,223 347,227 345,234 L 324,304 C 318,321 307,329 288,334 C 283,336 279,340 277,348 L 244,464 C 241,475 231,480 219,478 C 207,477 201,470 205,458 L 246,340 C 248,334 245,331 240,327 C 231,321 231,309 235,298 Z"/>
+      <path id="Garfo-reflexo" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="1.2" stroke-linecap="round" d="M 263,228 L 240,300 C 236,312 238,320 244,325 M 249,344 L 209,457 C 206,466 211,471 217,473"/>
+    </g>
+    <g id="05-Faca">
+      <g id="Faca-sombra-de-contato" fill="#A65A16" stroke="#A65A16" stroke-linejoin="round">
+        <path opacity=".045" stroke-width="15" transform="translate(6 8)" d="M 405,224 C 415,220 425,224 424,233 C 423,240 419,253 415,266 L 350,464 C 346,478 338,485 326,483 C 313,482 305,475 309,462 L 341,368 C 343,362 338,360 333,357 C 328,354 327,350 330,341 L 349,281 C 358,251 381,232 405,224 Z"/>
+        <path opacity=".075" stroke-width="8" transform="translate(5 7)" d="M 405,224 C 415,220 425,224 424,233 C 423,240 419,253 415,266 L 350,464 C 346,478 338,485 326,483 C 313,482 305,475 309,462 L 341,368 C 343,362 338,360 333,357 C 328,354 327,350 330,341 L 349,281 C 358,251 381,232 405,224 Z"/>
+        <path opacity=".20" stroke-width="3" transform="translate(5 6)" d="M 405,224 C 415,220 425,224 424,233 C 423,240 419,253 415,266 L 350,464 C 346,478 338,485 326,483 C 313,482 305,475 309,462 L 341,368 C 343,362 338,360 333,357 C 328,354 327,350 330,341 L 349,281 C 358,251 381,232 405,224 Z"/>
+      </g>
+      <path id="Faca-extrusao" fill="url(#symbol-side)" transform="translate(3 4)" d="M 405,224 C 415,220 425,224 424,233 C 423,240 419,253 415,266 L 350,464 C 346,478 338,485 326,483 C 313,482 305,475 309,462 L 341,368 C 343,362 338,360 333,357 C 328,354 327,350 330,341 L 349,281 C 358,251 381,232 405,224 Z"/>
+      <path id="Faca-face-branca" fill="url(#ceramic-white)" d="M 405,224 C 415,220 425,224 424,233 C 423,240 419,253 415,266 L 350,464 C 346,478 338,485 326,483 C 313,482 305,475 309,462 L 341,368 C 343,362 338,360 333,357 C 328,354 327,350 330,341 L 349,281 C 358,251 381,232 405,224 Z"/>
+      <path id="Faca-reflexo" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="1.3" stroke-linecap="round" d="M 403,227 C 378,236 359,254 351,283 L 333,342 M 343,373 L 313,462 C 310,470 314,475 321,478"/>
+    </g>
+  </g>
+</svg>
