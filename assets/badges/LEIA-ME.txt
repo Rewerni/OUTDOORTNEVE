@@ -1,0 +1,12 @@
+BADGES OFICIAIS — PENDENTES
+
+O ambiente de criação não tinha acesso às páginas oficiais (rede bloqueada).
+No SVG, os grupos abaixo são PLACEHOLDERS com a posição e a proporção já reservadas:
+
+  17-App-Store-badge-PLACEHOLDER   → 450 x 150 un.  Badge "Baixar na App Store" (preto, pt-BR)
+                                     Fonte: Apple Marketing Tools (tools.applemarketingtools.com)
+  18-Google-Play-badge-PLACEHOLDER → 507 x 150 un.  Badge "Disponível no Google Play" (pt-BR)
+                                     Fonte: Google Play Badges (play.google.com/intl/pt-BR/badges)
+
+Substitua cada grupo pelo arquivo oficial, mantendo a altura de 150 un. e respeitando
+a área de proteção definida pelas diretrizes de cada loja. Não imprimir com os placeholders.
