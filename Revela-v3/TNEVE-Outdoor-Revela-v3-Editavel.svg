@@ -37,7 +37,7 @@
 <path d="M3690 1100C3690 480 4600 210 6150 150C7150 124 8150 104 9120 92V2600C8720 2705 8180 2775 7560 2790C6880 2806 6260 2830 5760 2985L5560 3120H3660L3690 1100Z" fill="white"/>
 </mask>
 <g mask="url(#mask2_8_1703)">
-<path d="M9000 0H3600V3000H9000V0Z" fill="#1C3E52" fill-opacity="0.5"/>
+<path d="M9000 0H3600V3000H9000V0Z" fill="#1C3E52" fill-opacity="0.3"/>
 <mask id="mask3_8_1703" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="3600" y="0" width="5400" height="3000">
 <path d="M9000 0H3600V3000H9000V0Z" fill="url(#paint5_radial_8_1703)"/>
 </mask>
