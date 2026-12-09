@@ -1,0 +1,21 @@
+<!doctype html><html><head><link rel="stylesheet" href="maplibre-gl.css"><script src="maplibre-gl.js"></script>
+<style>html,body{margin:0;background:transparent}#m{position:absolute;left:0;top:0}</style></head><body><div id="m"></div><script>
+window.go=async(cfg)=>{
+ const el=document.getElementById('m'); el.style.width=cfg.w+'px'; el.style.height=cfg.h+'px';
+ const style=await (await fetch(cfg.styleFile||'brand_style.json')).json();
+ if(cfg.style) for(const [id,p] of Object.entries(cfg.style)){const l=style.layers.find(x=>x.id==id); if(l) Object.assign(l.paint,p)}
+ window.map=new maplibregl.Map({container:'m',style,center:cfg.center,zoom:cfg.zoom,pitch:cfg.pitch||0,bearing:cfg.bearing||0,
+   attributionControl:false,interactive:false,preserveDrawingBuffer:true,pixelRatio:cfg.pr||1,maxPitch:85,fadeDuration:0,maxCanvasSize:[16384,16384]});
+ if(cfg.fov){map.transform.fov=cfg.fov;}
+ await new Promise(r=>map.once('idle',r));
+ if(cfg.anchor){for(let i=0;i<4;i++){const p=map.project(cfg.anchor.ll); map.panBy([p.x-cfg.anchor.at[0],p.y-cfg.anchor.at[1]],{animate:false});} await new Promise(r=>map.once('idle',r));}
+ const pts={}; for(const [k,ll] of Object.entries(cfg.points||{})){const p=map.project(ll); pts[k]=[p.x,p.y]}
+ const polys={}; for(const [k,arr] of Object.entries(cfg.polys||{})){polys[k]=arr.map(ll=>{const p=map.project(ll);return [p.x,p.y]})}
+ const E=(ll,h)=>{const p=map.transform.coordinatePoint(maplibregl.MercatorCoordinate.fromLngLat(ll),h);return [p.x,p.y]};
+ const epts={}; for(const [k,v] of Object.entries(cfg.epoints||{})){epts[k]=E(v[0],v[1])}
+ const epolys={}; for(const [k,v] of Object.entries(cfg.epolys||{})){epolys[k]=v.pts.map(ll=>E(ll,v.h))}
+ const ppm={}; for(const [k,ll] of Object.entries(cfg.ppm||{})){const a=E(ll,0),b=E(ll,100);ppm[k]=[Math.hypot(a[0]-b[0],a[1]-b[1])/100]}
+ const places=[]; if(cfg.places){for(const f of map.querySourceFeatures('openmaptiles',{sourceLayer:'place'})){const c=f.geometry.coordinates; if(f.geometry.type!='Point')continue; const p=map.project(c); places.push({name:f.properties.name,cls:f.properties.class,ll:c,xy:[p.x,p.y]})}}
+ return {places,epts,epolys,ppm,img:cfg.noimg?'x,':map.getCanvas().toDataURL('image/png'),pts,polys};
+};
+</script></body></html>
