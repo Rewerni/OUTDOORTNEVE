@@ -4,7 +4,7 @@ from outer import render
 from PIL import Image
 from scipy import ndimage
 CD='/tmp/claude-0/s/224507875595/scratchpad/cidade/'
-P=(-40,1.1,(6300,2550))
+P=(-40,1.1,(6800,2850))
 for n,st in [('r_brand','cidade_style.json'),('r_mask','mask_style.json'),('r_app','app_style.json')]:
     render(n,*P,style=st,pr=2)
 mb=np.asarray(Image.open(CD+'r_brand.png').convert('RGB')).astype(np.float32)/255

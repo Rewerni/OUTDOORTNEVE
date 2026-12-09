@@ -46,12 +46,12 @@ hl=('<g id="Headline" font-family="Poppins" font-weight="700" font-size="352" le
     '<text x="470" y="1225">para descobrir</text><text x="470" y="1557">eventos ao redor.</text></g>')
 import math
 from outer import TIP, mperdeg
-def bill(lon,lat,b=-40,sc=1.1,tip=(6300,2550)):
+def bill(lon,lat,b=-40,sc=1.1,tip=(6800,2850)):
     kx,ky=mperdeg(); e=(lon-TIP[0])*kx; n=(lat-TIP[1])*ky; t=math.radians(b)
     dx=e*math.cos(t)-n*math.sin(t); dy=-e*math.sin(t)-n*math.cos(t)
     return tip[0]+dx/sc, tip[1]+dy/sc
 labs='<g id="Bairros" font-family="Inter" font-weight="600" font-size="62" letter-spacing="6" fill="#1C3E52" fill-opacity="0.62" text-anchor="middle">'
-for nm,ll in [('PONTA VERDE',(-35.7034,-9.6605)),('JATIÚCA',(-35.7061,-9.6503)),('MANGABEIRAS',(-35.7147,-9.647)),('CRUZ DAS ALMAS',(-35.6996,-9.6335))]:
+for nm,ll in [('PONTA VERDE',(-35.7034,-9.6605)),('JATIÚCA',(-35.7061,-9.6503)),('MANGABEIRAS',(-35.7147,-9.647))]:
     x,y=bill(*ll); print(nm,round(x),round(y)); labs+=f'<text x="{x:.0f}" y="{y:.0f}">{nm}</text>'
 labs+='</g>'
 glow=glow+labs
