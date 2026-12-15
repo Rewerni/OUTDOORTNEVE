@@ -1,0 +1,47 @@
+<!doctype html><html><head><style>
+html,body{margin:0;width:1800px;height:1800px;overflow:hidden;font-family:Inter}
+.scene{position:absolute;inset:0;background:
+ radial-gradient(60% 40% at 30% 20%,rgba(255,226,180,.55),transparent 70%),
+ radial-gradient(40% 30% at 85% 15%,rgba(255,240,215,.5),transparent 70%),
+ linear-gradient(180deg,#d9c8b1 0%,#c9b49a 45%,#b9a185 62%);}
+.bokeh{position:absolute;border-radius:50%;filter:blur(18px)}
+.wall-panel{position:absolute;left:0;right:0;top:0;height:1110px;background:
+ repeating-linear-gradient(90deg,rgba(90,62,40,.10) 0 2px,transparent 2px 180px),
+ linear-gradient(180deg,rgba(120,88,60,.15),rgba(80,55,35,.25));filter:blur(3px)}
+.counter{position:absolute;left:-100px;right:-100px;top:1080px;bottom:0;
+ background:linear-gradient(180deg,#f3efe9 0%,#e9e3db 30%,#ddd5ca 100%);}
+.counter:before{content:'';position:absolute;inset:0;background:
+ radial-gradient(120% 60% at 30% 0%,rgba(255,255,255,.7),transparent 60%),
+ radial-gradient(40% 12% at 52% 10%,rgba(28,62,82,.10),transparent 70%)}
+.edge{position:absolute;left:-100px;right:-100px;top:1068px;height:16px;background:linear-gradient(#fbf9f6,#d8d0c5)}
+.stage{position:absolute;left:0;top:0;width:1800px;height:1800px;perspective:2600px;perspective-origin:50% 35%}
+.stand{position:absolute;left:520px;top:150px;width:760px;height:1075px;transform-style:preserve-3d;
+ transform:rotateY(-17deg) rotateX(0deg)}
+.panel{position:absolute;left:0;top:0;width:760px;height:1075px;transform-origin:50% 100%;transform:rotateX(9deg);transform-style:preserve-3d}
+.paper{position:absolute;left:20px;top:22px;width:720px;height:1018px;background:url(art_sim.jpg) center/cover;
+ box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.acr{position:absolute;inset:0;border-radius:6px;
+ background:linear-gradient(118deg,rgba(255,255,255,.0) 0%,rgba(255,255,255,.22) 18%,rgba(255,255,255,.05) 30%,rgba(255,255,255,0) 52%,rgba(255,255,255,.10) 70%,rgba(255,255,255,0) 82%);
+ box-shadow:inset 0 0 0 2px rgba(255,255,255,.55),inset 0 0 0 4px rgba(170,215,220,.25);transform:translateZ(6px)}
+.thick{position:absolute;top:0;right:-7px;width:7px;height:100%;background:linear-gradient(90deg,rgba(190,230,235,.85),rgba(120,170,175,.6));transform-origin:0 50%;transform:rotateY(90deg)}
+.foot{position:absolute;left:0;top:1075px;width:760px;height:230px;transform-origin:50% 0%;transform:rotateX(90deg);
+ background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.12));box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.lip{position:absolute;left:0;top:1040px;width:760px;height:40px;transform:translateZ(14px);
+ background:linear-gradient(180deg,rgba(255,255,255,.45),rgba(220,240,242,.25));border-radius:3px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset}
+.shadow{position:absolute;left:520px;top:1150px;width:930px;height:170px;border-radius:50%;
+ background:radial-gradient(closest-side,rgba(60,45,30,.38),rgba(60,45,30,.10) 60%,transparent);filter:blur(10px);transform:skewX(-20deg)}
+.cshadow{position:absolute;left:575px;top:1196px;width:760px;height:22px;border-radius:50%;background:rgba(40,30,20,.42);filter:blur(6px)}
+.bell{position:absolute;left:1440px;top:1215px;width:170px;height:95px}
+.plant{position:absolute;left:120px;top:780px;width:260px;height:330px;filter:blur(5px)}
+</style></head><body>
+<div class="scene"><div class="wall-panel"></div>
+<div class="bokeh" style="left:90px;top:120px;width:140px;height:140px;background:rgba(255,214,150,.55)"></div>
+<div class="bokeh" style="left:1480px;top:90px;width:180px;height:180px;background:rgba(255,230,190,.5)"></div>
+<div class="bokeh" style="left:1300px;top:420px;width:110px;height:110px;background:rgba(255,205,140,.45)"></div>
+<div class="bokeh" style="left:260px;top:520px;width:90px;height:90px;background:rgba(255,220,170,.45)"></div>
+<div class="edge"></div><div class="counter"></div>
+<div class="shadow"></div><div class="cshadow"></div>
+<svg class="bell" viewBox="0 0 170 95"><ellipse cx="85" cy="88" rx="80" ry="7" fill="rgba(40,30,20,.25)"/><rect x="10" y="74" width="150" height="12" rx="6" fill="#c9a24e"/><path d="M25 74a60 55 0 0 1 120 0z" fill="#d9b765"/><path d="M40 70a46 44 0 0 1 40-38" stroke="#fff3c9" stroke-width="5" fill="none" opacity=".7"/><rect x="78" y="10" width="14" height="10" rx="3" fill="#b8913e"/></svg>
+</div>
+<div class="stage"><div class="stand"><div class="foot"></div><div class="panel"><div class="paper"></div><div class="acr"></div><div class="thick"></div><div class="lip"></div></div></div></div>
+</body></html>
